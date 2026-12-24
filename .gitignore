@@ -1,0 +1,6 @@
+.venv
+
+data/*
+!data/raw
+
+private/
