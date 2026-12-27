@@ -1,5 +1,7 @@
 .venv
-.vscode
+
+.vscode/*
+!.vscode/load_msvc.py
 
 __pycache__/
 .ipynb_checkpoints/
